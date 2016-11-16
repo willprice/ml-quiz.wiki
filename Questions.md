@@ -16,17 +16,18 @@
 | 5                   | a question on an advanced topic that was not discussed in the book (e.g., topics discussed in the epilogue) |                   |
 
 
-| Chapter | Chapter Name                        | Questions covering chapter |
-|---------|-------------------------------------|----------------------------|
-| 1       | Prologue                            |                            |
-| 2       | The ingredients of machine learning |                            |
-| 3       | Binary classification               |                            |
-| 4       | Concept learning                    |                            |
-| 5       | Tree models                         |                            |
-| 6       | Rule models                         |                            |
-| 7       | Linear models                       |                            |
-| 8       | Distance-based models               |                            |
-| 9       | Probabilistic models                |                            |
-| 10      | Features                            |                            |
-| 11      | Model ensembles                     |                            |
-| 12      | Machine learning experiments        |                            |
+| Chapter   | Chapter Name                          | Questions covering chapter   |
+| --------- | ------------------------------------- | ---------------------------- |
+| 1         | The ingredients of machine learning   |                              |
+| 2         | Binary classification                 |                              |
+| 3         | Beyond Binary classification          |                              |
+| 4         | Concept learning                      |                              |
+| 5         | Tree models                           |                              |
+| 6         | Rule models                           |                              |
+| 7         | Linear models                         |                              |
+| 8         | Distance-based models                 |                              |
+| 9         | Probabilistic models                  |                              |
+| 10        | Features                              |                              |
+| 11        | Model ensembles                       |                              |
+| 12        | Machine learning experiments          |                              |
+
