@@ -9,7 +9,7 @@
 
 | Question difficulty | Guideline | Questions of this difficulty |
 |-------------------- | --------- | ---------------------------|
-| 1                   | can be answered by looking up a specific passage in the book (e.g., match the following impurity measures with their mathematical definition) |                           |
+| 1                   | can be answered by looking up a specific passage in the book (e.g., match the following impurity measures with their mathematical definition) |                          |
 | 2                   | requires some straightforward reasoning or calculation (e.g., complete the following contingency table)                                       |                           |
 | 3                   | requires more involved reasoning or calculation (e.g., a question involving some training data)                                               |                           |
 | 4                   | requires reasoning beyond what was discussed in the lectures (e.g., material on starred slides such as kernel methods)                        |                           |
@@ -18,7 +18,7 @@
 
 | Chapter   | Chapter Name                          | Questions covering chapter   |
 | --------- | ------------------------------------- | ---------------------------- |
-| 1         | The ingredients of machine learning   |                              |
+| 1         | The ingredients of machine learning   | 1                            |
 | 2         | Binary classification                 |                              |
 | 3         | Beyond Binary classification          |                              |
 | 4         | Concept learning                      |                              |
@@ -31,3 +31,6 @@
 | 11        | Model ensembles                       |                              |
 | 12        | Machine learning experiments          |                              |
 
+| Question | Author |
+| -------- | ------ |
+| 1        | Will   |
