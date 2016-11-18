@@ -1,10 +1,19 @@
-| Question type     | Description                                            | Questions using this type   |
+| Problem type      | Description                                            | Questions with type         |
 | ---------------   | -------------                                          | --------------------------- |
-| "definition"      | tests definitional knowledge                           |                             |
-| "calculation"     | the answer needs to be derived by means of calculation |                             |
-| "problem-solving" | the question requires reasoning beyond calculation     |                             |
-| "training"        | the question is about training particular models       |  1                          |
-| "evaluation"      | the question is about evaluating particular models     |                             |
+| `definition`      | tests definitional knowledge                           |                             |
+| `calculation`     | the answer needs to be derived by means of calculation |                             |
+| `problem-solving` | the question requires reasoning beyond calculation     |                             |
+| `training`        | the question is about training particular models       | 1                           |
+| `evaluation`      | the question is about evaluating particular models     |                             |
+
+| Question Type        | Description                | Questions with type |
+| -------------        | -----------                | ------------------- |
+| `single`             | Single choice              | 1                   |
+| `multiple`           | Multiple choice            |                     |
+| `sort`               | Order elements             |                     |
+| `blank_answer`       | Fill in the blanks         |                     |
+| `cloze_answer`       | Fill in contingency matrix |                     |
+| `matrix_sort_answer` | Match objects              |                     |
 
 
 | Question difficulty | Guideline | Questions of this difficulty |
