@@ -1,9 +1,9 @@
 | Question type     | Description                                            | Questions using this type   |
 | ---------------   | -------------                                          | --------------------------- |
 | "definition"      | tests definitional knowledge                           |                             |
-| "calculation"     | the answer needs to be derived by means of calculation | 1                           |
+| "calculation"     | the answer needs to be derived by means of calculation |                             |
 | "problem-solving" | the question requires reasoning beyond calculation     |                             |
-| "training"        | the question is about training particular models       |                             |
+| "training"        | the question is about training particular models       |  1                          |
 | "evaluation"      | the question is about evaluating particular models     |                             |
 
 
