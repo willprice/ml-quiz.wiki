@@ -1,6 +1,6 @@
 | Problem type      | Description                                            | Questions with type         |
 | ---------------   | -------------                                          | --------------------------- |
-| `definition`      | tests definitional knowledge                           |                             |
+| `definition`      | tests definitional knowledge                           | 2                           |
 | `calculation`     | the answer needs to be derived by means of calculation |                             |
 | `problem-solving` | the question requires reasoning beyond calculation     |                             |
 | `training`        | the question is about training particular models       | 1                           |
@@ -12,7 +12,7 @@
 | `multiple`           | Multiple choice            |                     |
 | `sort`               | Order elements             |                     |
 | `blank_answer`       | Fill in the blanks         |                     |
-| `cloze_answer`       | Fill in contingency matrix |                     |
+| `cloze_answer`       | Fill in contingency matrix | 2                   |
 | `matrix_sort_answer` | Match objects              |                     |
 
 
@@ -28,7 +28,7 @@
 | Chapter   | Chapter Name                          | Questions covering chapter   |
 | --------- | ------------------------------------- | ---------------------------- |
 | 1         | The ingredients of machine learning   | 1                            |
-| 2         | Binary classification                 |                              |
+| 2         | Binary classification                 | 2                            |
 | 3         | Beyond Binary classification          |                              |
 | 4         | Concept learning                      |                              |
 | 5         | Tree models                           |                              |
@@ -43,3 +43,4 @@
 | Question | Author |
 | -------- | ------ |
 | 1        | Will   |
+| 2        | Will   |
