@@ -30,7 +30,7 @@
 | 1         | The ingredients of machine learning   | 1                            |
 | 2         | Binary classification                 | 2                            |
 | 3         | Beyond Binary classification          |                              |
-| 4         | Concept learning                      | 4                            |
+| 4         | Concept learning                      | 3                            |
 | 5         | Tree models                           |                              |
 | 6         | Rule models                           |                              |
 | 7         | Linear models                         |                              |
