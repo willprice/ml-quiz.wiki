@@ -8,12 +8,12 @@
 
 | Question Type        | Description                | Questions with type |
 | -------------        | -----------                | ------------------- |
-| `single`             | Single choice              | 1                   |
-| `multiple`           | Multiple choice            |                     |
-| `sort`               | Order elements             |                     |
-| `blank_answer`       | Fill in the blanks         | 3, 4                |
-| `cloze_answer`       | Fill in contingency matrix | 2                   |
-| `matrix_sort_answer` | Match objects              |                     |
+| `single`             | Single choice              | 1, 14               |
+| `multiple`           | Multiple choice            | 16                  |
+| `sort`               | Order elements             | 6                   |
+| `blank_answer`       | Fill in the blanks         | 3, 4, 5             |
+| `cloze_answer`       | Fill in contingency matrix | 2, 12               |
+| `matrix_sort_answer` | Match objects              | 11                  |
 
 
 | Question difficulty | Guideline | Questions of this difficulty |
@@ -28,13 +28,13 @@
 | Chapter   | Chapter Name                          | Questions covering chapter   |
 | --------- | ------------------------------------- | ---------------------------- |
 | 1         | The ingredients of machine learning   | 1                            |
-| 2         | Binary classification                 | 2                            |
-| 3         | Beyond Binary classification          |                              |
-| 4         | Concept learning                      | 3                            |
-| 5         | Tree models                           |                              |
-| 6         | Rule models                           |                              |
+| 2         | Binary classification                 | 2, 5                         |
+| 3         | Beyond Binary classification          | 6                            |
+| 4         | Concept learning                      | 3, 11                        |
+| 5         | Tree models                           | 12                           |
+| 6         | Rule models                           | 14                           |
 | 7         | Linear models                         |                              |
-| 8         | Distance-based models                 |                              |
+| 8         | Distance-based models                 | 16                           |
 | 9         | Probabilistic models                  |                              |
 | 10        | Features                              |                              |
 | 11        | Model ensembles                       |                              |
@@ -47,3 +47,9 @@
 | 2        | Will   |
 | 3        | Will   |
 | 4        | Will   |
+| 5        | Sandra |
+| 6        | Sandra |
+| 11       | Sandra |
+| 12       | Sandra |
+| 14       | Sandra |
+| 16       | Sandra |
